@@ -390,3 +390,15 @@ document.addEventListener("DOMContentLoaded", function () {
 
   restartAnimation();
 })();
+(function () {
+  const header = document.querySelector('.site-header');
+  if (!header) return;
+
+  const setHeaderHeight = () => {
+    document.documentElement.style.setProperty('--header-h', header.offsetHeight + 'px');
+  };
+
+  setHeaderHeight();
+  window.addEventListener('load', setHeaderHeight);
+  window.addEventListener('resize', setHeaderHeight);
+})();

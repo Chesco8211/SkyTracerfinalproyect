@@ -5,7 +5,7 @@
     <link rel="stylesheet" href="style.css">
     <link rel="manifest" href="manifest.json">
     <meta name="theme-color" content="#24211e">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
     <title>SkyTracer Private Jets</title>
   </head>
   <body>
@@ -360,12 +360,17 @@
           <iframe 
             width="315" 
             height="560" 
-            src="https://www.youtube.com/embed/rsEcEOMPLF8" 
+            src="https://www.youtube.com/embed/rsEcEOMPLF8?playsinline=1&rel=0"
             title="Entrevista Aviación - SkyTracer" 
-            frameborder="0" 
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen>
           </iframe>
+          <p class="video-fallback">
+    <a href="https://www.youtube.com/shorts/rsEcEOMPLF8" target="_blank" rel="noopener noreferrer">
+      Watch on YouTube
+    </a>
+  </p>
         </div>
       </section>
     </main>
