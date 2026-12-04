@@ -9,3 +9,14 @@ android/app/build/
 android/local.properties
 android/captures/
 .idea/
+
+# Dependencias instaladas por npm
+# Archivos locales y temporales de Android
+.gradle/
+**/build/
+# Credenciales de firma y variables privadas
+*.jks
+*.keystore
+.env
+.env.*
+!.env.example
