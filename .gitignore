@@ -22,3 +22,7 @@ android/captures/
 .env
 .env.*
 !.env.example
+
+# Archivos personales de Xcode
+xcuserdata/
+*.xcuserstate
