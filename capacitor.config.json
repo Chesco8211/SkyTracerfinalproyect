@@ -1,5 +1,17 @@
 {
   "appId": "com.chesco8211.skytracer",
   "appName": "SkyTracer",
-  "webDir": "www"
+  "webDir": "www",
+  "server": {
+    "url": "https://chesco8211.github.io/SkyTracerfinalproyect/",
+    "allowNavigation": [
+      "youtube.com",
+      "*.youtube.com",
+      "*.ytimg.com",
+      "*.googlevideo.com"
+    ],
+    "hostname": "tudominio.com",
+    "iosScheme": "https",
+    "androidScheme": "https"
+  }
 }
