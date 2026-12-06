@@ -402,3 +402,9 @@ document.addEventListener("DOMContentLoaded", function () {
   window.addEventListener('load', setHeaderHeight);
   window.addEventListener('resize', setHeaderHeight);
 })();
+(function () {
+  const cap = window.Capacitor;
+  if (cap && typeof cap.getPlatform === 'function' && cap.getPlatform() === 'ios') {
+    document.documentElement.classList.add('in-ios-app');
+  }
+})();
