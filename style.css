@@ -149,9 +149,9 @@ main {
 /* SKYTRACER: dorado metálico con relieve */
 .logo-interactive-container .logo {
   font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-  font-size: 2 rem;
+  font-size: 2.5 rem;
   font-weight: 900;
-  letter-spacing: 3px;
+  letter-spacing: 3.2px;
   text-decoration: none;
   display: block;
   line-height: 1.15;
@@ -190,7 +190,7 @@ main {
   color: var(--gold-dark);
   font-weight: 600;
   display: block;
-  font-size: .9rem;
+  font-size: .99rem;
   letter-spacing: 4px;
   margin-top: 4px;
 }
