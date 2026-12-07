@@ -122,7 +122,7 @@ main {
   align-items: center;
   justify-content: flex-start;
   width: auto;
-  height: 70px;
+  height: 80px;
   cursor: pointer;
   gap: 12px;
 }
@@ -149,7 +149,7 @@ main {
 /* SKYTRACER: dorado metálico con relieve */
 .logo-interactive-container .logo {
   font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-  font-size: 2.5 rem;
+  font-size: 3 rem;
   font-weight: 900;
   letter-spacing: 3.2px;
   text-decoration: none;
@@ -942,11 +942,11 @@ img, canvas, video, .logo-img, [class*="icon"] {
   }
 
   .logo-interactive-container {
-    height: 42px;
+    height: 54px;
   }
 
   .logo-interactive-container .logo {
-    font-size: 1.1rem;
+    font-size: 1.5rem;
   }
 
   .site-header nav {
