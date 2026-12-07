@@ -122,7 +122,7 @@ main {
   align-items: center;
   justify-content: flex-start;
   width: auto;
-  height: 50px;
+  height: 60px;
   cursor: pointer;
   gap: 12px;
 }
@@ -149,9 +149,9 @@ main {
 /* SKYTRACER: dorado metálico con relieve */
 .logo-interactive-container .logo {
   font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-  font-size: 1.35rem;
+  font-size: 1.7rem;
   font-weight: 900;
-  letter-spacing: 2.5px;
+  letter-spacing: 3px;
   text-decoration: none;
   display: block;
   line-height: 1.15;
@@ -190,7 +190,7 @@ main {
   color: var(--gold-dark);
   font-weight: 600;
   display: block;
-  font-size: 0.55rem;
+  font-size: 0.7rem;
   letter-spacing: 4px;
   margin-top: 4px;
 }
@@ -1119,4 +1119,8 @@ img, canvas, video, .logo-img, [class*="icon"] {
   .logo-interactive-container .logo-sub {
     text-indent: 3px;
   }
+}
+/* Zona segura en la app de iPhone */
+html.in-ios-app .site-header {
+  padding-top: calc(max(env(safe-area-inset-top), 50px) + 6px);
 }
