@@ -190,7 +190,7 @@ main {
   color: var(--gold-dark);
   font-weight: 600;
   display: block;
-  font-size: rem;
+  font-size: .9rem;
   letter-spacing: 4px;
   margin-top: 4px;
 }
